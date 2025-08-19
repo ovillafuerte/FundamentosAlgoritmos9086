@@ -1,0 +1,7 @@
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\bin\Debug\Ejemplo19086.exe.config
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\bin\Debug\Ejemplo19086.exe
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\bin\Debug\Ejemplo19086.pdb
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\obj\Debug\Ejemplo19086.csproj.AssemblyReference.cache
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\obj\Debug\Ejemplo19086.csproj.CoreCompileInputs.cache
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\obj\Debug\Ejemplo19086.exe
+C:\Users\ALUMNO\source\repos\Ejemplo19086\Ejemplo19086\obj\Debug\Ejemplo19086.pdb
